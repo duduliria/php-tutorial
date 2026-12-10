@@ -1,0 +1,214 @@
+<section id="operadores-atribuicao">
+          <h1>Operadores de atribuição</h1>
+
+          <h2>O que são operadores de atribuição?</h2>
+          <p>
+            Imagine que você tenha um cofrinho e coloque R$ 10 dentro dele.
+            Depois, recebe mais R$ 5 e coloca no mesmo cofrinho.
+          </p>
+          <p>Agora você tem R$ 15 guardados.</p>
+          <p>
+            Na programação, os operadores de atribuição permitem armazenar
+            valores em variáveis e também atualizar os valores que já estão
+            guardados.
+          </p>
+
+          <h2>Conhecendo os operadores</h2>
+
+          <h3>Atribuição simples (=)</h3>
+          <p>
+            O sinal de igual é utilizado para colocar um valor dentro de uma
+            variável.
+          </p>
+          <p>É como colocar uma quantia de dinheiro dentro de um cofrinho.</p>
+
+          <pre><code>&lt;?php
+
+$saldo = 100;
+
+echo $saldo;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>100</code></pre>
+
+          <h3>Adição e atribuição (+=)</h3>
+          <p>
+            Adiciona um valor ao conteúdo que já está armazenado na variável.
+          </p>
+          <p>Imagine que você tenha R$ 100 no cofrinho e receba mais R$ 50.</p>
+
+          <pre><code>&lt;?php
+
+$saldo = 100;
+
+$saldo += 50;
+
+echo $saldo;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>150</code></pre>
+
+          <p>É a mesma coisa que escrever: $saldo = $saldo + 50.</p>
+
+          <h3>Subtração e atribuição (-=)</h3>
+          <p>Retira um valor do conteúdo que já está armazenado na variável.</p>
+          <p>Imagine que você tenha R$ 100 e gaste R$ 30.</p>
+
+          <pre><code>&lt;?php
+
+$saldo = 100;
+
+$saldo -= 30;
+
+echo $saldo;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>70</code></pre>
+
+          <p>É a mesma coisa que escrever: $saldo = $saldo - 30.</p>
+
+          <h3>Multiplicação e atribuição (*=)</h3>
+          <p>
+            Multiplica o valor que já está na variável por outro valor e guarda
+            o novo resultado.
+          </p>
+          <p>
+            Imagine que você tenha 5 caixas e queira triplicar essa quantidade.
+          </p>
+
+          <pre><code>&lt;?php
+
+$caixas = 5;
+
+$caixas *= 3;
+
+echo $caixas;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>15</code></pre>
+
+          <p>É a mesma coisa que escrever: $caixas = $caixas * 3.</p>
+
+          <h3>Divisão e atribuição (/=)</h3>
+          <p>
+            Divide o valor armazenado na variável por outro valor e guarda o
+            resultado.
+          </p>
+          <p>
+            Imagine que você tenha R$ 100 e queira dividir esse valor igualmente
+            em duas partes.
+          </p>
+
+          <pre><code>&lt;?php
+
+$dinheiro = 100;
+
+$dinheiro /= 2;
+
+echo $dinheiro;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>50</code></pre>
+
+          <p>É a mesma coisa que escrever: $dinheiro = $dinheiro / 2.</p>
+
+          <h3>Módulo e atribuição (%=)</h3>
+          <p>
+            Calcula o resto de uma divisão e guarda esse resultado na própria
+            variável.
+          </p>
+          <p>
+            Imagine que você tenha 10 balas e queira dividir entre 3 crianças.
+            Quantas balas sobrarão?
+          </p>
+
+          <pre><code>&lt;?php
+
+$balas = 10;
+
+$balas %= 3;
+
+echo $balas;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>1</code></pre>
+
+          <p>É a mesma coisa que escrever: $balas = $balas % 3.</p>
+
+          <h3>Concatenação e atribuição (.=)</h3>
+          <p>
+            Adiciona um texto ao final de outro texto que já está armazenado na
+            variável.
+          </p>
+          <p>
+            Imagine que você esteja escrevendo uma frase e queira acrescentar
+            mais palavras sem apagar o que já escreveu.
+          </p>
+
+          <pre><code>&lt;?php
+
+$mensagem = "Olá";
+
+$mensagem .= " Maria!";
+
+echo $mensagem;
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>Olá Maria!</code></pre>
+
+          <p>
+            É a mesma coisa que escrever: $mensagem = $mensagem . " Maria!".
+          </p>
+
+          <h2>Resumo dos operadores de atribuição</h2>
+          <ul>
+            <li><strong>=</strong> Guarda um valor na variável.</li>
+            <li>
+              <strong>+=</strong> Adiciona um valor ao conteúdo existente.
+            </li>
+            <li><strong>-=</strong> Subtrai um valor do conteúdo existente.</li>
+            <li><strong>*=</strong> Multiplica o conteúdo por outro valor.</li>
+            <li><strong>/=</strong> Divide o conteúdo por outro valor.</li>
+            <li><strong>%=</strong> Guarda o resto de uma divisão.</li>
+            <li><strong>.=</strong> Adiciona um texto ao final de outro.</li>
+          </ul>
+
+          <h2>Exemplo prático - Atualizando um saldo</h2>
+          <p>
+            Imagine que você tenha uma conta com R$ 200. Depois, recebe R$ 100 e
+            realiza uma compra de R$ 50. Quanto dinheiro restará?
+          </p>
+
+          <pre><code>&lt;?php
+
+$saldo = 200;
+
+$saldo += 100;
+$saldo -= 50;
+
+echo "Saldo final: R$ $saldo";
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>Saldo final: R$ 250</code></pre>
+
+          <p>
+            Primeiro adicionamos R$ 100 ao saldo e depois retiramos R$ 50. O
+            resultado final é R$ 250.
+          </p>
+        </section>

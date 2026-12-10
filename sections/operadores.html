@@ -1,0 +1,220 @@
+<section id="operadores">
+          <h1>Operadores aritméticos</h1>
+
+          <h2>O que são operadores aritméticos?</h2>
+          <p>
+            Você já precisou somar o preço de dois produtos, dividir uma conta
+            entre amigos ou calcular quanto dinheiro sobrou depois de uma
+            compra?
+          </p>
+          <p>Essas situações fazem parte da matemática do nosso cotidiano.</p>
+          <p>
+            Na programação, também precisamos realizar esses cálculos. Para
+            isso, utilizamos os operadores aritméticos.
+          </p>
+          <p>
+            Eles são símbolos que permitem realizar operações matemáticas com os
+            valores armazenados nas variáveis.
+          </p>
+
+          <h2>Conhecendo os operadores</h2>
+
+          <h3>Adição (+)</h3>
+          <p>
+            Utilizada para somar dois ou mais valores. Imagine que você comprou
+            dois produtos e deseja descobrir quanto gastou no total.
+          </p>
+          <pre><code>10 + 5 = 15</code></pre>
+
+          <h3>Subtração (-)</h3>
+          <p>
+            Utilizada para descobrir a diferença entre dois valores. Por
+            exemplo, calcular quanto dinheiro sobrou depois de realizar uma
+            compra.
+          </p>
+          <pre><code>10 - 5 = 5</code></pre>
+
+          <h3>Multiplicação (*)</h3>
+          <p>
+            Utilizada para multiplicar valores. Imagine que você queira comprar
+            vários produtos com o mesmo preço.
+          </p>
+          <pre><code>10 * 5 = 50</code></pre>
+
+          <h3>Divisão (/)</h3>
+          <p>
+            Utilizada para dividir um valor por outro. Por exemplo, dividir uma
+            conta igualmente entre amigos.
+          </p>
+          <pre><code>10 / 5 = 2</code></pre>
+
+          <h3>Módulo (%)</h3>
+          <p>
+            Utilizado para descobrir o resto de uma divisão. Imagine que você
+            tenha 10 balas e queira dividir igualmente entre 3 crianças. Cada
+            uma recebe 3, mas sobra 1 bala.
+          </p>
+          <pre><code>10 % 3 = 1</code></pre>
+
+          <h2>Exemplos na prática</h2>
+
+          <h3>Exemplo 1 - Somando dois números</h3>
+          <p>
+            Imagine que você comprou dois produtos: um custa R$ 20 e o outro
+            custa R$ 30. Quanto você gastou no total?
+          </p>
+
+          <pre><code>&lt;?php
+
+$produto1 = 20;
+$produto2 = 30;
+
+$total = $produto1 + $produto2;
+
+echo "Total da compra: R$ $total";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Total da compra: R$ 50</code></pre>
+
+          <p>
+            Nesse exemplo, utilizamos o operador + para somar os preços dos dois
+            produtos.
+          </p>
+
+          <h3>Exemplo 2 - Calculando o troco</h3>
+          <p>
+            Imagine que você foi a uma loja, comprou um produto de R$ 35 e pagou
+            com uma nota de R$ 50. Quanto deverá receber de troco?
+          </p>
+
+          <pre><code>&lt;?php
+
+$valorPago = 50;
+$valorProduto = 35;
+
+$troco = $valorPago - $valorProduto;
+
+echo "Seu troco será: R$ $troco";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Seu troco será: R$ 15</code></pre>
+
+          <p>
+            Utilizamos o operador - para descobrir quanto sobrou depois de pagar
+            pelo produto.
+          </p>
+
+          <h3>Exemplo 3 - Calculando o valor de vários produtos</h3>
+          <p>
+            Imagine que você queira comprar 4 cadernos, e cada um custa R$ 12.
+            Quanto você vai gastar?
+          </p>
+
+          <pre><code>&lt;?php
+
+$quantidade = 4;
+$preco = 12;
+
+$total = $quantidade * $preco;
+
+echo "Valor total: R$ $total";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Valor total: R$ 48</code></pre>
+
+          <p>
+            Utilizamos o operador * para multiplicar a quantidade pelo preço de
+            cada produto.
+          </p>
+
+          <h3>Exemplo 4 - Dividindo uma conta</h3>
+          <p>
+            Imagine que você e mais dois amigos foram a uma pizzaria. A conta
+            ficou em R$ 90 e vocês decidiram dividir igualmente.
+          </p>
+
+          <pre><code>&lt;?php
+
+$conta = 90;
+$pessoas = 3;
+
+$valorIndividual = $conta / $pessoas;
+
+echo "Cada pessoa pagará: R$ $valorIndividual";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Cada pessoa pagará: R$ 30</code></pre>
+
+          <p>
+            Utilizamos o operador / para dividir o valor da conta pela
+            quantidade de pessoas.
+          </p>
+
+          <h3>Exemplo 5 - Descobrindo o resto de uma divisão</h3>
+          <p>
+            Imagine que você tenha 10 balas e queira dividir igualmente entre 3
+            crianças.
+          </p>
+          <p>
+            Cada criança receberá 3 balas, mas sobrará 1 bala. É exatamente para
+            descobrir esse restante que utilizamos o operador %.
+          </p>
+
+          <pre><code>&lt;?php
+
+$balas = 10;
+$criancas = 3;
+
+$resto = $balas % $criancas;
+
+echo "Balas que sobraram: $resto";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Balas que sobraram: 1</code></pre>
+
+          <h2>Curiosidade: números pares e ímpares</h2>
+          <p>
+            O operador % também pode ser utilizado para descobrir se um número é
+            par ou ímpar.
+          </p>
+          <p>
+            Quando dividimos um número por 2 e o resto é zero, ele é par. Caso
+            contrário, é ímpar.
+          </p>
+
+          <h3>Exemplo 6 - Verificando um número</h3>
+
+          <pre><code>&lt;?php
+
+$numero = 10;
+
+$resto = $numero % 2;
+
+echo "Resto da divisão: $resto";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Resto da divisão: 0</code></pre>
+
+          <p>Como o resto foi zero, sabemos que o número 10 é par.</p>
+
+          <h2>Resumindo</h2>
+          <ul class="lista-operadores">
+            <li><strong>+</strong> Adição: soma valores.</li>
+            <li><strong>-</strong> Subtração: diminui valores.</li>
+            <li><strong>*</strong> Multiplicação: multiplica valores.</li>
+            <li><strong>/</strong> Divisão: divide valores.</li>
+            <li><strong>%</strong> Módulo: encontra o resto da divisão.</li>
+          </ul>
+        </section>

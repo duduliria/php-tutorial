@@ -1,0 +1,149 @@
+<section id="variaveis">
+          <h1>Declaração de variáveis e tipos de dados</h1>
+
+          <h2>O que são variáveis?</h2>
+          <p>
+            Imagine que você tenha várias caixas em sua casa. Cada caixa guarda
+            alguma coisa: uma guarda brinquedos, outra guarda roupas e outra
+            guarda materiais escolares.
+          </p>
+          <p>
+            Na programação, uma variável funciona de maneira parecida! Ela é
+            como uma caixinha que guarda uma informação para que possamos
+            utilizá-la depois.
+          </p>
+          <p>
+            Podemos criar variáveis para guardar o nome de uma pessoa, sua
+            idade, o preço de um produto ou qualquer outra informação.
+          </p>
+          <p>No PHP, toda variável começa com o símbolo $ (cifrão).</p>
+
+          <h2>Como declarar uma variável?</h2>
+          <p>
+            Para criar uma variável, precisamos escolher um nome e colocar uma
+            informação dentro dela utilizando o sinal de igual (=).
+          </p>
+
+          <h3>Exemplo 1 - Criando variáveis</h3>
+
+          <pre><code>&lt;?php
+
+      $nome = "Maria";
+      $idade = 18;
+      $altura = 1.65;
+
+?&gt;</code></pre>
+
+          <p>Nesse exemplo, criamos três variáveis:</p>
+          <ul>
+            <li>$nome guarda o texto "Maria".</li>
+            <li>$idade guarda o número 18.</li>
+            <li>$altura guarda o número 1.65.</li>
+          </ul>
+          <p>
+            No PHP, não precisamos informar antecipadamente se uma variável será
+            texto ou número. O próprio PHP identifica o tipo de informação que
+            estamos armazenando.
+          </p>
+
+          <h2>Conhecendo os tipos de dados</h2>
+          <p>
+            Assim como existem diferentes tipos de objetos em uma caixa, também
+            existem diferentes tipos de informações na programação.
+          </p>
+
+          <h3>String - Texto</h3>
+          <p>
+            Utilizado para guardar palavras, frases e nomes. É como uma caixa
+            que guarda informações escritas.
+          </p>
+          <pre><code>$nome = "Carlos";
+$cidade = "Vitória";</code></pre>
+
+          <h3>Integer - Número inteiro</h3>
+          <p>
+            Utilizado para guardar números sem casas decimais, como idade,
+            quantidade de produtos ou número de alunos.
+          </p>
+          <pre><code>$idade = 20;
+$quantidade = 15;</code></pre>
+
+          <h3>Float - Número decimal</h3>
+          <p>
+            Utilizado para guardar números com casas decimais, como altura, peso
+            e preço de produtos.
+          </p>
+          <pre><code>$altura = 1.75;
+$preco = 29.90;</code></pre>
+
+          <h3>Boolean - Verdadeiro ou falso</h3>
+          <p>
+            Utilizado quando queremos representar apenas duas possibilidades:
+            verdadeiro ou falso.
+          </p>
+          <pre><code>$aprovado = true;
+$reprovado = false;</code></pre>
+
+          <h2>Como descobrir o tipo de uma variável?</h2>
+          <p>
+            Imagine que você tenha várias caixas fechadas e queira descobrir o
+            que existe dentro de cada uma.
+          </p>
+          <p>
+            No PHP, podemos utilizar uma ferramenta chamada var_dump(). Ela
+            mostra o conteúdo da variável e também informa qual é o seu tipo.
+          </p>
+
+          <h3>Exemplo 2 - Utilizando var_dump()</h3>
+
+          <pre><code>&lt;?php
+
+$nome = "Ana";
+$idade = 25;
+$altura = 1.70;
+
+var_dump($nome);
+var_dump($idade);
+var_dump($altura);
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>string(3) "Ana"
+int(25)
+float(1.7)</code></pre>
+
+          <p>
+            Observe que o PHP identifica automaticamente se a informação é um
+            texto, um número inteiro ou um número decimal.
+          </p>
+
+          <h2>O que é o var_dump()?</h2>
+          <p>
+            O var_dump() é como uma lupa: ele permite olhar mais de perto o
+            conteúdo de uma variável.
+          </p>
+          <p>
+            É bastante útil quando estamos aprendendo ou queremos verificar se
+            uma informação está sendo armazenada corretamente.
+          </p>
+
+          <h3>Exemplo 3 - Verificando diferentes informações</h3>
+
+          <pre><code>&lt;?php
+
+$produto = "Teclado";
+$preco = 89.90;
+$disponivel = true;
+
+var_dump($produto);
+var_dump($preco);
+var_dump($disponivel);
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>string(7) "Teclado"
+float(89.9)
+bool(true)</code></pre>
+        </section>

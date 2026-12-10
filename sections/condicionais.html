@@ -1,0 +1,287 @@
+<section id="condicionais">
+  <h1>Estruturas condicionais - if e else</h1>
+
+  <h2>O que são estruturas condicionais?</h2>
+  <p>
+    Imagine que você está saindo de casa e olha pela janela para verificar se
+    está chovendo.
+  </p>
+  <p>
+    Se estiver chovendo, você pega um guarda-chuva. Caso contrário, sai
+    normalmente.
+  </p>
+  <p>
+    Na programação acontece algo parecido! As estruturas condicionais permitem
+    que o programa tome decisões dependendo de determinadas situações.
+  </p>
+  <p>É como ensinar o computador a pensar: "Se acontecer isso, faça aquilo".</p>
+
+  <h2>O que é o if?</h2>
+  <p>
+    A palavra if significa "se". Ela é utilizada quando queremos verificar se
+    uma condição é verdadeira.
+  </p>
+  <p>
+    Imagine que uma pessoa só possa entrar em um brinquedo se tiver pelo menos
+    1,50 metro de altura.
+  </p>
+
+  <h3>Estrutura básica</h3>
+  <pre><code>if (condicao) {
+    // Código executado se a condição for verdadeira
+}</code></pre>
+
+  <h2>1. IF simples</h2>
+  <p>
+    O IF simples é utilizado quando queremos executar uma ação somente se
+    determinada condição for verdadeira.
+  </p>
+  <p>
+    Se a condição for falsa, o programa simplesmente continua sem executar o
+    conteúdo que está dentro do IF.
+  </p>
+
+  <h3>Exemplo 1 - Verificando a idade</h3>
+  <p>
+    Imagine que uma pessoa precisa ter pelo menos 18 anos para poder entrar em
+    determinado estabelecimento.
+  </p>
+
+  <pre><code>&lt;?php
+
+$idade = 20;
+
+if ($idade >= 18) {
+    echo "Entrada permitida!";
+}
+
+?&gt;</code></pre>
+
+  <h4>Resultado esperado</h4>
+  <pre><code>Entrada permitida!</code></pre>
+
+  <p>
+    Como a idade é 20, a condição é verdadeira e o programa executa o comando
+    echo.
+  </p>
+
+  <p>
+    Se a idade fosse 15, nada seria exibido pelo IF, pois a condição seria
+    falsa.
+  </p>
+
+  <h2>2. IF e ELSE - Condicional composta</h2>
+  <p>
+    Agora imagine que você queira que o programa apresente uma resposta
+    independentemente do resultado da condição.
+  </p>
+  <p>
+    Se a pessoa tiver 18 anos ou mais, poderá entrar. Caso contrário, receberá
+    uma mensagem informando que a entrada não é permitida.
+  </p>
+  <p>
+    Para isso, utilizamos o ELSE, que significa "senão" ou "caso contrário".
+  </p>
+
+  <h3>Estrutura básica</h3>
+  <pre><code>if (condicao) {
+    // Se for verdadeiro
+} else {
+    // Se for falso
+}</code></pre>
+
+  <h3>Exemplo 2 - Verificando a idade</h3>
+  <pre><code>&lt;?php
+
+$idade = 16;
+
+if ($idade >= 18) {
+    echo "Entrada permitida!";
+} else {
+    echo "Entrada não permitida!";
+}
+
+?&gt;</code></pre>
+
+  <h4>Resultado esperado</h4>
+  <pre><code>Entrada não permitida!</code></pre>
+
+  <p>
+    Como a idade é 16, a condição é falsa. Por isso, o programa executa o código
+    que está dentro do ELSE.
+  </p>
+
+  <p>Perceba que apenas um dos caminhos será executado: ou o IF ou o ELSE.</p>
+
+  <h2>3. IF, ELSE IF e ELSE - Condicional encadeada</h2>
+  <p>
+    Imagine que um professor precise verificar a situação de um aluno de acordo
+    com sua nota.
+  </p>
+  <p>Podemos ter três possibilidades:</p>
+  <ul>
+    <li>Nota maior ou igual a 7: aprovado.</li>
+    <li>Nota maior ou igual a 5: recuperação.</li>
+    <li>Nota menor que 5: reprovado.</li>
+  </ul>
+  <p>
+    Nesse caso, precisamos verificar mais de uma condição. Para isso, utilizamos
+    o ELSE IF.
+  </p>
+  <p>
+    O ELSE IF significa algo parecido com: "Se não aconteceu a primeira
+    condição, verifique esta outra".
+  </p>
+
+  <h3>Estrutura básica</h3>
+  <pre><code>if (condicao1) {
+    // Primeira possibilidade
+} else if (condicao2) {
+    // Segunda possibilidade
+} else {
+    // Nenhuma das condições anteriores
+}</code></pre>
+
+  <h3>Exemplo 3 - Situação do aluno</h3>
+  <pre><code>&lt;?php
+
+$nota = 6;
+
+if ($nota >= 7) {
+    echo "Aluno aprovado!";
+} else if ($nota >= 5) {
+    echo "Aluno em recuperação!";
+} else {
+    echo "Aluno reprovado!";
+}
+
+?&gt;</code></pre>
+
+  <h4>Resultado esperado</h4>
+  <pre><code>Aluno em recuperação!</code></pre>
+
+  <p>
+    Como a nota é 6, a primeira condição é falsa. Então o programa verifica a
+    segunda condição. Como 6 é maior ou igual a 5, o aluno está em recuperação.
+  </p>
+
+  <p>
+    O ELSE é executado somente quando nenhuma das condições anteriores é
+    verdadeira.
+  </p>
+
+  <h2>4. IF aninhado</h2>
+  <p>
+    Imagine que você esteja tentando acessar uma conta. Primeiro, o sistema
+    verifica se o usuário informou o nome de usuário correto.
+  </p>
+  <p>
+    Se estiver correto, o sistema verifica a senha. Somente depois dessas duas
+    verificações o acesso poderá ser permitido.
+  </p>
+  <p>
+    O IF aninhado acontece quando colocamos uma estrutura IF dentro de outra
+    estrutura IF.
+  </p>
+  <p>É como se uma decisão dependesse de outra decisão.</p>
+
+  <h3>Estrutura básica</h3>
+  <pre><code>if (condicao1) {
+
+    if (condicao2) {
+        // Código executado se as duas forem verdadeiras
+    }
+
+}</code></pre>
+
+  <h3>Exemplo 4 - Verificando usuário e senha</h3>
+  <pre><code>&lt;?php
+
+$usuario = "admin";
+$senha = "1234";
+
+if ($usuario == "admin") {
+
+    if ($senha == "1234") {
+        echo "Acesso permitido!";
+    } else {
+        echo "Senha incorreta!";
+    }
+
+} else {
+    echo "Usuário não encontrado!";
+}
+
+?&gt;</code></pre>
+
+  <h4>Resultado esperado</h4>
+  <pre><code>Acesso permitido!</code></pre>
+
+  <p>
+    Primeiro, o programa verifica se o usuário está correto. Como está, ele
+    entra no primeiro IF e verifica a senha.
+  </p>
+  <p>
+    Como a senha também está correta, o programa apresenta a mensagem "Acesso
+    permitido!".
+  </p>
+
+  <p>
+    Se o usuário estivesse incorreto, o programa nem chegaria a verificar a
+    senha, pois a segunda condição está dentro do primeiro IF.
+  </p>
+
+  <h2>Entendendo a diferença</h2>
+
+  <h3>IF simples</h3>
+  <p>Verifica uma condição e executa algo somente se ela for verdadeira.</p>
+  <pre><code>if (condicao) {
+    // Executa se for verdadeiro
+}</code></pre>
+
+  <h3>IF e ELSE - Composto</h3>
+  <p>
+    Apresenta dois caminhos possíveis: um para verdadeiro e outro para falso.
+  </p>
+  <pre><code>if (condicao) {
+    // Verdadeiro
+} else {
+    // Falso
+}</code></pre>
+
+  <h3>IF e ELSE IF - Encadeado</h3>
+  <p>Permite verificar várias condições diferentes, uma depois da outra.</p>
+  <pre><code>if (condicao1) {
+    // Primeira possibilidade
+} else if (condicao2) {
+    // Segunda possibilidade
+} else {
+    // Outra possibilidade
+}</code></pre>
+
+  <h3>IF aninhado</h3>
+  <p>
+    Acontece quando colocamos uma estrutura condicional dentro de outra. Uma
+    decisão depende da anterior.
+  </p>
+  <pre><code>if (condicao1) {
+
+    if (condicao2) {
+        // Outra decisão
+    }
+
+}</code></pre>
+
+  <h2>Resumindo</h2>
+  <ul>
+    <li><strong>IF:</strong> verifica se uma condição é verdadeira.</li>
+    <li><strong>ELSE:</strong> executa quando a condição do IF é falsa.</li>
+    <li>
+      <strong>ELSE IF:</strong> verifica uma nova condição quando a anterior é
+      falsa.
+    </li>
+    <li>
+      <strong>IF aninhado:</strong> coloca uma decisão dentro de outra decisão.
+    </li>
+  </ul>
+</section>

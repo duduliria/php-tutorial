@@ -1,0 +1,175 @@
+<section id="operadores-relacionais">
+          <h1>Operadores relacionais</h1>
+
+          <h2>O que são operadores relacionais?</h2>
+          <p>
+            Imagine que você está participando de uma competição e precisa
+            descobrir quem é mais rápido, quem tem a maior pontuação ou quem
+            conseguiu atingir determinada meta.
+          </p>
+          <p>
+            Para fazer essas comparações, precisamos verificar se uma informação
+            é igual, diferente, maior ou menor que outra.
+          </p>
+          <p>
+            Na programação, os operadores relacionais servem justamente para
+            comparar dois valores. O resultado dessa comparação sempre será
+            verdadeiro (true) ou falso (false).
+          </p>
+
+          <h2>Conhecendo os operadores</h2>
+
+          <h3>Igual a (==)</h3>
+          <p>
+            Verifica se dois valores são iguais. É como perguntar: "Esses dois
+            valores são iguais?"
+          </p>
+          <pre><code>&lt;?php
+
+$idade = 18;
+
+var_dump($idade == 18);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Idêntico a (===)</h3>
+          <p>
+            Verifica se dois valores possuem o mesmo conteúdo e também o mesmo
+            tipo. Não basta serem iguais, precisam ser do mesmo tipo.
+          </p>
+          <pre><code>&lt;?php
+
+$numero = 10;
+
+var_dump($numero === "10");
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(false)</code></pre>
+          <p>
+            Por quê? Porque o primeiro valor é um número inteiro (int) e o
+            segundo é um texto (string).
+          </p>
+
+          <h3>Diferente de (!=)</h3>
+          <p>
+            Verifica se dois valores são diferentes. É como perguntar: "Esses
+            valores não são iguais?"
+          </p>
+          <pre><code>&lt;?php
+
+$idade = 20;
+
+var_dump($idade != 18);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Não idêntico (!==)</h3>
+          <p>Verifica se dois valores são diferentes no conteúdo ou no tipo.</p>
+          <pre><code>&lt;?php
+
+$numero = 10;
+
+var_dump($numero !== "10");
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Maior que (&gt;)</h3>
+          <p>
+            Verifica se o primeiro valor é maior que o segundo. Imagine comparar
+            a idade de duas pessoas.
+          </p>
+          <pre><code>&lt;?php
+
+$idade = 25;
+
+var_dump($idade > 18);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Menor que (&lt;)</h3>
+          <p>Verifica se o primeiro valor é menor que o segundo.</p>
+          <pre><code>&lt;?php
+
+$idade = 15;
+
+var_dump($idade < 18);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Maior ou igual a (&gt;=)</h3>
+          <p>
+            Verifica se um valor é maior ou igual a outro. Imagine uma prova em
+            que a nota mínima para aprovação seja 7. Quem tirar exatamente 7
+            também será aprovado.
+          </p>
+          <pre><code>&lt;?php
+
+$nota = 7;
+
+var_dump($nota >= 7);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h3>Menor ou igual a (&lt;=)</h3>
+          <p>
+            Verifica se um valor é menor ou igual a outro. Imagine que uma
+            promoção seja válida para compras de até R$ 100.
+          </p>
+          <pre><code>&lt;?php
+
+$compra = 100;
+
+var_dump($compra <= 100);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <h2>Resumo dos operadores relacionais</h2>
+          <ul>
+            <li><strong>==</strong> Compara se dois valores são iguais.</li>
+            <li>
+              <strong>===</strong> Compara se os valores e os tipos são iguais.
+            </li>
+            <li><strong>!=</strong> Verifica se os valores são diferentes.</li>
+            <li>
+              <strong>!==</strong> Verifica se os valores ou tipos são
+              diferentes.
+            </li>
+            <li><strong>&gt;</strong> Maior que.</li>
+            <li><strong>&lt;</strong> Menor que.</li>
+            <li><strong>&gt;=</strong> Maior ou igual a.</li>
+            <li><strong>&lt;=</strong> Menor ou igual a.</li>
+          </ul>
+
+          <h2>Exemplo prático - Verificando uma aprovação</h2>
+          <p>
+            Imagine que um aluno precisa tirar uma nota maior ou igual a 7 para
+            ser aprovado.
+          </p>
+          <pre><code>&lt;?php
+
+$nota = 8;
+
+$aprovado = $nota >= 7;
+
+var_dump($aprovado);
+
+?&gt;</code></pre>
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+          <p>Como a nota foi 8, a comparação retornou verdadeiro.</p>
+        </section>

@@ -1,0 +1,176 @@
+<section id="entrada-saida">
+          <h1>Leitura de dados, casting e saída de dados</h1>
+
+          <h2>O que é entrada de dados?</h2>
+          <p>
+            Imagine que você esteja conversando com alguém e faça uma pergunta:
+            "Qual é o seu nome?"
+          </p>
+          <p>A pessoa responde: "João".</p>
+          <p>
+            Na programação acontece algo parecido! A entrada de dados é o
+            momento em que o programa recebe uma informação fornecida pelo
+            usuário.
+          </p>
+          <p>
+            No PHP, quando estamos trabalhando pelo terminal, podemos utilizar o
+            readline() para fazer perguntas e receber respostas.
+          </p>
+
+          <h2>Como utilizar o readline()?</h2>
+          <p>
+            O readline() apresenta uma mensagem na tela e espera que o usuário
+            digite alguma informação.
+          </p>
+          <p>
+            É como fazer uma pergunta e esperar a resposta antes de continuar.
+          </p>
+
+          <h3>Exemplo 1 - Perguntando o nome</h3>
+
+          <pre><code>&lt;?php
+
+$nome = readline("Digite seu nome: ");
+
+echo "Olá, $nome!";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Digite seu nome: João
+Olá, João!</code></pre>
+
+          <p>
+            Perceba que o programa esperou o usuário digitar o nome para depois
+            apresentar a mensagem.
+          </p>
+
+          <h2>O que é casting?</h2>
+          <p>
+            Imagine que você receba uma caixa com uma etiqueta escrita "texto",
+            mas dentro dela existe o número 10.
+          </p>
+          <p>
+            Você consegue ler esse número, mas o computador pode estar tratando
+            essa informação como texto, e não como um número.
+          </p>
+          <p>
+            O casting é uma maneira de transformar uma informação de um tipo
+            para outro.
+          </p>
+
+          <h3>Principais conversões</h3>
+          <ul>
+            <li>
+              <strong>(int)</strong> transforma uma informação em número
+              inteiro.
+            </li>
+            <li>
+              <strong>(float)</strong> transforma uma informação em número
+              decimal.
+            </li>
+          </ul>
+
+          <h3>Exemplo 2 - Convertendo para número inteiro</h3>
+
+          <pre><code>&lt;?php
+
+$idade = readline("Digite sua idade: ");
+
+$idade = (int) $idade;
+
+echo "Sua idade é: $idade";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Digite sua idade: 20
+Sua idade é: 20</code></pre>
+
+          <p>
+            Nesse exemplo, o usuário digitou a idade, mas utilizamos (int) para
+            transformar a informação recebida em um número inteiro.
+          </p>
+
+          <h3>Exemplo 3 - Convertendo para número decimal</h3>
+
+          <pre><code>&lt;?php
+
+$preco = readline("Digite o preço do produto: ");
+
+$preco = (float) $preco;
+
+echo "Preço informado: R$ $preco";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Digite o preço do produto: 49.90
+Preço informado: R$ 49.9</code></pre>
+
+          <p>Utilizamos (float) porque o preço pode possuir casas decimais.</p>
+          <p>
+            Atenção: em PHP, normalmente utilizamos ponto (.) para separar as
+            casas decimais, não vírgula.
+          </p>
+
+          <h2>O que é saída de dados?</h2>
+          <p>
+            Se a entrada de dados é o momento em que o programa recebe uma
+            informação, a saída de dados é o momento em que ele apresenta uma
+            resposta.
+          </p>
+          <p>
+            Imagine uma máquina de refrigerante: você escolhe uma bebida, a
+            máquina recebe sua escolha e depois entrega o produto.
+          </p>
+          <p>
+            Na programação, o echo funciona como a parte que apresenta uma
+            resposta na tela.
+          </p>
+
+          <h2>Como utilizar o echo?</h2>
+          <p>
+            O echo é utilizado para mostrar textos, números e informações
+            armazenadas em variáveis.
+          </p>
+
+          <h3>Exemplo 4 - Apresentando informações</h3>
+
+          <pre><code>&lt;?php
+
+$nome = "Mariana";
+$idade = 22;
+
+echo "Nome: $nome";
+echo "\n";
+echo "Idade: $idade";
+
+?&gt;</code></pre>
+
+          <h3>Resultado esperado</h3>
+          <pre><code>Nome: Mariana
+Idade: 22</code></pre>
+
+          <p>
+            O \n serve para pular uma linha, deixando a apresentação das
+            informações mais organizada.
+          </p>
+
+          <h2>Resumindo</h2>
+          <ul>
+            <li>
+              <strong>readline():</strong> recebe informações digitadas pelo
+              usuário.
+            </li>
+            <li>
+              <strong>(int):</strong> transforma uma informação em número
+              inteiro.
+            </li>
+            <li>
+              <strong>(float):</strong> transforma uma informação em número
+              decimal.
+            </li>
+            <li><strong>echo:</strong> apresenta informações na tela.</li>
+          </ul>
+        </section>

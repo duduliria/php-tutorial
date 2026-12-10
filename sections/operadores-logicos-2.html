@@ -1,0 +1,183 @@
+<section id="operadores-logicos">
+          <h1>Operadores lógicos</h1>
+
+          <h2>O que são operadores lógicos?</h2>
+          <p>
+            Imagine que você queira entrar em um cinema. Para conseguir entrar,
+            precisa ter um ingresso e estar dentro da idade permitida para
+            determinado filme.
+          </p>
+          <p>
+            Perceba que existem duas condições que precisam ser verificadas. Não
+            basta ter apenas o ingresso, é necessário atender também à outra
+            condição.
+          </p>
+          <p>
+            Na programação, os operadores lógicos permitem combinar duas ou mais
+            condições para chegar a um resultado.
+          </p>
+
+          <h2>Conhecendo os operadores</h2>
+
+          <h3>E lógico (&&)</h3>
+          <p>
+            O operador E exige que todas as condições sejam verdadeiras. Se uma
+            delas for falsa, o resultado será falso.
+          </p>
+          <p>
+            Imagine que para participar de um passeio você precise ter
+            autorização dos pais E estar com o uniforme. É necessário cumprir as
+            duas condições.
+          </p>
+
+          <pre><code>&lt;?php
+
+$autorizacao = true;
+$uniforme = true;
+
+$resultado = $autorizacao && $uniforme;
+
+var_dump($resultado);
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <p>
+            Se uma das duas condições fosse falsa, o resultado também seria
+            falso.
+          </p>
+
+          <h3>OU lógico (||)</h3>
+          <p>
+            O operador OU permite que pelo menos uma das condições seja
+            verdadeira.
+          </p>
+          <p>
+            Imagine que você possa pagar uma compra com dinheiro OU cartão. Se
+            tiver qualquer uma dessas opções, poderá realizar o pagamento.
+          </p>
+
+          <pre><code>&lt;?php
+
+$dinheiro = false;
+$cartao = true;
+
+$resultado = $dinheiro || $cartao;
+
+var_dump($resultado);
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <p>
+            Mesmo sem dinheiro, a pessoa possui cartão. Por isso, o resultado é
+            verdadeiro.
+          </p>
+
+          <h3>Negação (!)</h3>
+          <p>
+            O operador NÃO inverte o resultado de uma condição. Se algo é
+            verdadeiro, passa a ser falso. Se algo é falso, passa a ser
+            verdadeiro.
+          </p>
+          <p>
+            Imagine um interruptor de luz: se a luz está ligada, ao inverter o
+            estado ela ficará desligada.
+          </p>
+
+          <pre><code>&lt;?php
+
+$ligado = true;
+
+$resultado = !$ligado;
+
+var_dump($resultado);
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(false)</code></pre>
+
+          <p>
+            Como a variável era verdadeira, o operador ! inverteu seu resultado
+            para falso.
+          </p>
+
+          <h3>OU exclusivo (xor)</h3>
+          <p>
+            O operador XOR funciona de uma maneira um pouco diferente: o
+            resultado será verdadeiro quando apenas uma das condições for
+            verdadeira.
+          </p>
+          <p>
+            Imagine uma situação em que você pode escolher apenas uma entre duas
+            opções. Se escolher as duas ou nenhuma, o resultado será falso.
+          </p>
+
+          <pre><code>&lt;?php
+
+$opcaoA = true;
+$opcaoB = false;
+
+$resultado = $opcaoA xor $opcaoB;
+
+var_dump($resultado);
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <p>
+            Como somente uma das condições é verdadeira, o resultado também é
+            verdadeiro.
+          </p>
+
+          <h2>Exemplo prático - Verificando acesso</h2>
+          <p>
+            Imagine que um sistema permita a entrada de uma pessoa somente
+            quando ela tiver pelo menos 18 anos E possuir um ingresso.
+          </p>
+
+          <pre><code>&lt;?php
+
+$idade = 20;
+$ingresso = true;
+
+$acesso = $idade >= 18 && $ingresso;
+
+var_dump($acesso);
+
+?&gt;</code></pre>
+
+          <h4>Resultado esperado</h4>
+          <pre><code>bool(true)</code></pre>
+
+          <p>
+            A pessoa tem 20 anos e possui ingresso. Portanto, as duas condições
+            foram atendidas.
+          </p>
+
+          <h2>Resumo dos operadores lógicos</h2>
+          <ul>
+            <li>
+              <strong>&amp;&amp;</strong> E: todas as condições precisam ser
+              verdadeiras.
+            </li>
+            <li>
+              <strong>||</strong> OU: pelo menos uma condição precisa ser
+              verdadeira.
+            </li>
+            <li>
+              <strong>!</strong> NÃO: inverte o resultado de uma condição.
+            </li>
+            <li>
+              <strong>xor</strong> OU exclusivo: somente uma condição pode ser
+              verdadeira.
+            </li>
+          </ul>
+        </section>
